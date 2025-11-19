@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Side Bar -->
+
+      <div class="side-bar">
+        <div class="sb-header">
+          <h1>Blue Notes</h1>
+        </div>
+
+        <div class="menu">
+          <div class="menu-icon-active">
+            <i class="fa-solid fa-calendar"></i> Today
+          </div>
+
+          <div class="menu-icon">
+            <i class="fa-solid fa-calendar-days"></i> Upcoming
+          </div>
+
+          <div class="menu-icon">
+            <i class="fa-solid fa-circle-check"></i> Completed
+          </div>
+
+          <div class="menu-icon"><i class="fa-solid fa-gear"></i> Settings</div>
+        </div>
+      </div>
+
+      <!-- Main Section -->
+
+      <div class="main-section">
+        <div class="ms-heading">
+          <div class="heading-top">
+            <div class="header">
+              <h1>Today's Task</h1>
+            </div>
+            <div class="header-input">
+              <input type="text" id="search" placeholder="Search Task" />
+
+              <button><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+          </div>
+
+          <div class="heading-add-task">
+            <input type="text" placeholder="Add a new task..." />
+            <button class="add-btn">Add</button>
+          </div>
+        </div>
+
+        <div class="ms-content">
+          <div class="task-group">
+            <div class="task-input">
+              <input type="checkbox" id="task1" />
+              <label for="task1">Finish Dev and Design Project</label>
+            </div>
+
+            <div class="task-button">
+              <button class="delete-btn">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="task-group">
+            <div class="task-input">
+              <input type="checkbox" id="task2" />
+              <label for="task2">Watch Corel Draw Lessons</label>
+            </div>
+
+            <div class="task-button">
+              <button class="delete-btn">
+                <i class="fa-solid fa-trash"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
